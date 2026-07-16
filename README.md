@@ -1,7 +1,7 @@
 <h1 align="left">Hi there, I'm Parthsarthy Saxena👋</h1>
 <h3 align="left">Looking to expand my domain in the field of Full Stack Web development and DevOps.<br> Interested in various technologies like Docker, Kubernetes and AWS.</h3>
-<img width="250" height="250" alt="nerd_car" src="https://github.com/user-attachments/assets/451d7dcd-adda-4f0a-9f8d-5ac46a0869f8" />
-<h4 align="left">Literally me while doing all this stuff 👆</h4>
+<!-- <img width="250" height="250" alt="nerd_car" src="https://github.com/user-attachments/assets/451d7dcd-adda-4f0a-9f8d-5ac46a0869f8" />
+<h4 align="left">Literally me while doing all this stuff 👆</h4> -->
 
 <h4>Know more about me right here! 👇</h4>
 
